@@ -1,0 +1,17 @@
+
+# Persistent local installation diagnostics
+/.ai-sdlc/install-logs/
+
+# APM installer staging
+/.apm-dist/
+
+# APM private Python dependencies
+/.apm/runtime/python-deps/
+
+# Repo-graph local index
+/.mygraph/
+outputs/brownfield/*/knowledge-plane/
+
+# Agent runtime state (session caches, workflow runs, audit traces)
+/.github/hooks/.cache/
+/outputs/runs/
