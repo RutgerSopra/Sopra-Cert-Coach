@@ -1,4 +1,12 @@
 <!-- AI_DISCLAIMER v1.0 -->
+<!--
+Sync Impact Report
+- Version change: 2.1.0 -> 3.0.0 (major: question-review governance redefined).
+- Modified principle: III. Courses as Content Packs.
+- Added sections: none.
+- Removed sections: none.
+- Follow-up: align course-pack specifications with the new review process.
+-->
 # SopraCertCoach Constitution
 
 > This file has been created (totally or partially) with the assistance of artificial intelligence tools.
@@ -40,14 +48,12 @@ plan can adapt if it explains why.
 - Videos MAY be linked.
 - A transcript or other third-party text MUST be included only when the pack records the
   licence or permission for it. Otherwise the pack links to the source.
-- Practice questions MUST be original, written by contributors.
-  - Contributors MAY use AI assistants such as GitHub Copilot while authoring.
-  - Before human review, each new or changed question SHOULD pass two independent AI
-    reviewers. Each reviewer solves the question without the answer key, tries to defend
-    another option, and cites the source passage that supports the answer. If more than
-    one answer can be defended, the question goes back for revision.
-  - Each question MUST be reviewed by a human through a pull request before it is
-    merged.
+- Practice questions MUST be original, AI-authored multiple-choice questions.
+  - Before merge, each new or changed question MUST pass one independent AI review.
+    The reviewer solves the question without the answer key, challenges the answer
+    and cites the official sources. Failed or missing reviews MUST block merge.
+  - A repository owner MUST approve the pull request's review process before merge.
+    Individual human review of every question is not required.
   - Questions MUST NOT be copied from real exams, exam dumps, or third-party practice
     exams.
 - Anyone MAY flag a question by opening a pull request or issue that names the course,
@@ -130,4 +136,4 @@ plan can adapt if it explains why.
   - PATCH: wording only.
 - Plans SHOULD include a short Constitution Check against Principles I–VII.
 
-**Version**: 2.1.0 | **Ratified**: 2026-12-15 | **Last Amended**: 2026-12-15
+**Version**: 3.0.0 | **Ratified**: 2026-12-15 | **Last Amended**: 2026-12-16
