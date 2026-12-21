@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sopracertcoach.local/schemas/question.schema.json",
+  "title": "Question",
+  "description": "One multiple-choice practice question version. Cross-field rules are enforced by code (see contracts/cli-contracts.md).",
+  "type": "object",
+  "required": ["id", "version", "domain", "subSkill", "objective", "question", "options", "requiredSelections", "correct", "explanation", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "domain": { "type": "string", "minLength": 1 },
+    "subSkill": { "type": "string", "minLength": 1 },
+    "objective": { "type": "string", "minLength": 1 },
+    "question": { "type": "string", "minLength": 1 },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "requiredSelections": { "type": "integer", "minimum": 1 },
+    "correct": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "explanation": { "type": "string", "minLength": 1 },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["url"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "passage": { "type": "string" }
+        }
+      }
+    }
+  }
+}
